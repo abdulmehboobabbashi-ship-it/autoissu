@@ -2,3 +2,4 @@ aiohttp
 pyotp
 requests
 numpy
+playwright
