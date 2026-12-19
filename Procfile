@@ -1,1 +1,1 @@
-worker: python totp.py
+worker: playwright install chromium && python totp.py
