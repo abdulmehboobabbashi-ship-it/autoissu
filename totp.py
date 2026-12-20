@@ -30,7 +30,7 @@ except ImportError:
     cv2 = None  # type: ignore
 
 API_HOST = "0.0.0.0"
-API_PORT = 8081
+API_PORT = int(os.getenv("PORT", "8081"))
 
 AC_TWO_FACTOR_URL = "https://accountscenter.instagram.com/password_and_security/two_factor/"
 TEMPLATE_DIR = "./totp_templates"
